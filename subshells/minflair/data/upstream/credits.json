@@ -336,6 +336,24 @@
       "sha": "2c8ff853e4ebac8898d6e953684e90274c5b0c2c",
       "subject": "style(shell): normalize installer script formatting",
       "url": "https://github.com/t4lentles5/minflair/commit/2c8ff853e4ebac8898d6e953684e90274c5b0c2c"
+    },
+    {
+      "author": "Omar Obregon",
+      "sha": "09f759293d16672f9b822c987afdd52a24f4297a",
+      "subject": "fix(niri): show OSD on keyboard layout changes",
+      "url": "https://github.com/t4lentles5/minflair/commit/09f759293d16672f9b822c987afdd52a24f4297a"
+    },
+    {
+      "author": "Omar Obregon",
+      "sha": "fec664303b710b28bcb04111e3cb4fc1b56e4d5c",
+      "subject": "fix(update): explicitly reload Quickshell on Niri",
+      "url": "https://github.com/t4lentles5/minflair/commit/fec664303b710b28bcb04111e3cb4fc1b56e4d5c"
+    },
+    {
+      "author": "Omar Obregon",
+      "sha": "b1e8945891aa3c4cbefa19f2e10bc23c8d957cb3",
+      "subject": "fix(niri): sync recording indicator with the first frame",
+      "url": "https://github.com/t4lentles5/minflair/commit/b1e8945891aa3c4cbefa19f2e10bc23c8d957cb3"
     }
   ]
 }

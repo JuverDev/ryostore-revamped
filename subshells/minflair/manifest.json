@@ -94,8 +94,8 @@
       "destination": "data/upstream/UPDATE.md",
       "install": true,
       "mode": "0644",
-      "sha256": "a3d62a056db3c56d23ef59d3f64fd56bea3a0cd6f058210a8240565ac5c5d9be",
-      "size": 22285,
+      "sha256": "6683f4c5365f11ddb4ab010afce902202e9bf0fd61c4f515e0260f814e138e18",
+      "size": 22808,
       "source": "data/upstream/UPDATE.md"
     },
     {
@@ -110,8 +110,8 @@
       "destination": "data/upstream/credits.json",
       "install": true,
       "mode": "0644",
-      "sha256": "30044d6f687e3a6feb0fc6011c84e1d1dbc0dad714bde2e3e172ae023c4a067e",
-      "size": 15901,
+      "sha256": "52c85ea6990853d3d82bd7db8e4a1af25cb195e6444ea6a05f50e9634becca94",
+      "size": 16727,
       "source": "data/upstream/credits.json"
     },
     {
@@ -142,8 +142,8 @@
       "destination": "data/upstream/report.json",
       "install": true,
       "mode": "0644",
-      "sha256": "947cd509cd8f84210a19ddda5bb9e8dd70fd8082967c32cd84b53602b3b9c2e5",
-      "size": 77981,
+      "sha256": "65380ef2fbc42fea14a47e0f7d629bb208e658539f3dd88ac77b34ceddfaf170",
+      "size": 78807,
       "source": "data/upstream/report.json"
     },
     {
@@ -3663,7 +3663,7 @@
       ]
     },
     "desktop": {
-      "bytes": 2383710,
+      "bytes": 2385885,
       "files": [
         "data/KEYBINDINGS.md",
         "data/colorschemes/minflair-default-light.json",

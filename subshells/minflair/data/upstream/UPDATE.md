@@ -1,6 +1,6 @@
 ## Upstream update: minflair
 
-- [t4lentles5/minflair](https://github.com/t4lentles5/minflair): [0410b148eb8d → 2c8ff853e4eb](https://github.com/t4lentles5/minflair/compare/0410b148eb8dc314ae428e2906251966839e0fb9...2c8ff853e4ebac8898d6e953684e90274c5b0c2c) (pin kept)
+- [t4lentles5/minflair](https://github.com/t4lentles5/minflair): [0410b148eb8d → b1e8945891aa](https://github.com/t4lentles5/minflair/compare/0410b148eb8dc314ae428e2906251966839e0fb9...b1e8945891aa3c4cbefa19f2e10bc23c8d957cb3) (pin kept)
 
 Upstream is merged per file after the item's import transforms. A conflicting file keeps its previous local content and is listed below; the pin advances regardless. `build.py --check` fails until every conflict is resolved. No automatic merge or installation is enabled.
 
@@ -183,6 +183,9 @@ Upstream commits (original authors and links):
 - [b9e6873cb8ec](https://github.com/t4lentles5/minflair/commit/b9e6873cb8ec6bfa6131d68f183088ed85ea354c) — t4lentles5: Merge pull request #26 from t4lentles5/release-2.5.0
 - [cc379ff678de](https://github.com/t4lentles5/minflair/commit/cc379ff678def0258a5485118690a4bfaebc50df) — Omar Obregon: fix(update): load complete Quickshell configuration on first run
 - [2c8ff853e4eb](https://github.com/t4lentles5/minflair/commit/2c8ff853e4ebac8898d6e953684e90274c5b0c2c) — Omar Obregon: style(shell): normalize installer script formatting
+- [09f759293d16](https://github.com/t4lentles5/minflair/commit/09f759293d16672f9b822c987afdd52a24f4297a) — Omar Obregon: fix(niri): show OSD on keyboard layout changes
+- [fec664303b71](https://github.com/t4lentles5/minflair/commit/fec664303b710b28bcb04111e3cb4fc1b56e4d5c) — Omar Obregon: fix(update): explicitly reload Quickshell on Niri
+- [b1e8945891aa](https://github.com/t4lentles5/minflair/commit/b1e8945891aa3c4cbefa19f2e10bc23c8d957cb3) — Omar Obregon: fix(niri): sync recording indicator with the first frame
 
 Local port contributors: carlos.
 Original licences and notices are retained. Credit is recorded without attribution trailers.
