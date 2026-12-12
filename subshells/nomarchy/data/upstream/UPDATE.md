@@ -1,6 +1,6 @@
 ## Upstream update: nomarchy
 
-- [basecamp/omarchy](https://github.com/basecamp/omarchy): [9bc01e7ce6f1 → a596c920856f](https://github.com/basecamp/omarchy/compare/9bc01e7ce6f1b1f30fde9605acc64a86fe11b08b...a596c920856f2967d7b41daa30abcb70d8f12493) (pin kept)
+- [basecamp/omarchy](https://github.com/basecamp/omarchy): [9bc01e7ce6f1 → 6d7e7ea3cf1a](https://github.com/basecamp/omarchy/compare/9bc01e7ce6f1b1f30fde9605acc64a86fe11b08b...6d7e7ea3cf1aca2d37cd6c5001098e9235a8366f) (pin kept)
 
 Upstream is merged per file after the item's import transforms. A conflicting file keeps its previous local content and is listed below; the pin advances regardless. `build.py --check` fails until every conflict is resolved. No automatic merge or installation is enabled.
 
@@ -45,6 +45,7 @@ Resolve each file by hand, then run `tools/upstream.py resolve nomarchy <file>`.
 - Upstream changed the source of Ryoku adapter bin/omarchy-plugin-add: bin/omarchy-plugin-add (Ryoku adapter (protected in schema 1).)
 - Upstream changed the source of Ryoku adapter bin/omarchy-plugin-disable: bin/omarchy-plugin-disable (Ryoku adapter (protected in schema 1).)
 - Upstream changed the source of Ryoku adapter bin/omarchy-plugin-enable: bin/omarchy-plugin-enable (Ryoku adapter (protected in schema 1).)
+- Upstream changed the source of Ryoku adapter bin/omarchy-powerprofiles-set: bin/omarchy-powerprofiles-set (Ryoku adapter (protected in schema 1).)
 - Upstream changed the source of Ryoku adapter bin/omarchy-restart-shell: bin/omarchy-restart-shell (Ryoku adapter (protected in schema 1).)
 - Upstream changed the source of Ryoku adapter bin/omarchy-shell: bin/omarchy-shell (Ryoku adapter (protected in schema 1).)
 - Upstream changed the source of Ryoku adapter bin/omarchy-sudo-passwordless: bin/omarchy-sudo-passwordless (Ryoku adapter (protected in schema 1).)
@@ -152,13 +153,14 @@ The item’s `data/KEYBINDINGS.md` records each port, remap, exclusion and outst
 | bin/omarchy-boot-sync | outside port | shared | outside port |
 | bin/omarchy-brightness-display | bin/omarchy-brightness-display | shared | Ryoku adapter |
 
-All 5764 file changes are retained in `data/upstream/report.json`.
+All 5774 file changes are retained in `data/upstream/report.json`.
 
 ### Changed shortcut definitions
 
 - bin/omarchy-bar: 0 added/changed, 0 removed/changed definitions. Full old/new inventories are in the report.
 - bin/omarchy-plugin-enable: 0 added/changed, 0 removed/changed definitions. Full old/new inventories are in the report.
 - default/hypr/bindings/dictation.lua: 1 added/changed, 0 removed/changed definitions. Full old/new inventories are in the report.
+- default/hypr/bindings/media.lua: 33 added/changed, 0 removed/changed definitions. Full old/new inventories are in the report.
 - default/hypr/bindings/utilities.lua: 67 added/changed, 0 removed/changed definitions. Full old/new inventories are in the report.
 - shell/Commons/Util.qml: 0 added/changed, 0 removed/changed definitions. Full old/new inventories are in the report.
 - shell/plugins/agents/Panel.qml: 0 added/changed, 0 removed/changed definitions. Full old/new inventories are in the report.

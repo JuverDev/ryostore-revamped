@@ -12799,6 +12799,54 @@
       "sha": "a596c920856f2967d7b41daa30abcb70d8f12493",
       "subject": "audio: tune the Lenovo Yoga Slim 7x 14Q8X9 speakers (#22309)",
       "url": "https://github.com/basecamp/omarchy/commit/a596c920856f2967d7b41daa30abcb70d8f12493"
+    },
+    {
+      "author": "Josh O'Rourke",
+      "sha": "9b941b726f4b359f58f5a4f7ec71c8f8bb6b40fd",
+      "subject": "Keep CX at minimum operating level in sleep on ASUS Zenbook 14 (UX3480QA) (#22857)",
+      "url": "https://github.com/basecamp/omarchy/commit/9b941b726f4b359f58f5a4f7ec71c8f8bb6b40fd"
+    },
+    {
+      "author": "David Heinemeier Hansson",
+      "sha": "5e4b286bf225755320672efed93b452db3532d6b",
+      "subject": "Keep notification actions steady across the bottom edge (#22980)",
+      "url": "https://github.com/basecamp/omarchy/commit/5e4b286bf225755320672efed93b452db3532d6b"
+    },
+    {
+      "author": "David Heinemeier Hansson",
+      "sha": "f31299defbfaeda0e06c03a07accc4cb18e1b679",
+      "subject": "Suggest switching to local time after connecting or waking (#22981)",
+      "url": "https://github.com/basecamp/omarchy/commit/f31299defbfaeda0e06c03a07accc4cb18e1b679"
+    },
+    {
+      "author": "Omarchybot",
+      "sha": "b100d518dd2c200783a1b29271a6f0133b8656ad",
+      "subject": "Update translations (#22985)",
+      "url": "https://github.com/basecamp/omarchy/commit/b100d518dd2c200783a1b29271a6f0133b8656ad"
+    },
+    {
+      "author": "Josh O'Rourke",
+      "sha": "8d7b334dd74cb92c86513ce2e8bbe6c1d95036e7",
+      "subject": "Bind XF86PerformanceMode to cycle power profiles with OSD (#22773)",
+      "url": "https://github.com/basecamp/omarchy/commit/8d7b334dd74cb92c86513ce2e8bbe6c1d95036e7"
+    },
+    {
+      "author": "Omarchybot",
+      "sha": "adae5d1f232c46498776f7a09faa83ecceea823b",
+      "subject": "Update translations (#22998)",
+      "url": "https://github.com/basecamp/omarchy/commit/adae5d1f232c46498776f7a09faa83ecceea823b"
+    },
+    {
+      "author": "Josh O'Rourke",
+      "sha": "51333051be9617a21afd9ed67f2ed530d15e9608",
+      "subject": "Sync camera-privacy keyboard LED and OSD with V4L2 privacy switch (#22379)",
+      "url": "https://github.com/basecamp/omarchy/commit/51333051be9617a21afd9ed67f2ed530d15e9608"
+    },
+    {
+      "author": "Omarchybot",
+      "sha": "6d7e7ea3cf1aca2d37cd6c5001098e9235a8366f",
+      "subject": "Update translations (#23000)",
+      "url": "https://github.com/basecamp/omarchy/commit/6d7e7ea3cf1aca2d37cd6c5001098e9235a8366f"
     }
   ]
 }

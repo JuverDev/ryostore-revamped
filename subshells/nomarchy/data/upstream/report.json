@@ -19,7 +19,7 @@
   "blockers": [
     "Candidate static validation failed: subshells/nomarchy/data/upstream/conflicts.json: unresolved upstream conflict in qml/nomarchy/Commons/Util.qml: overlapping upstream and local edits (resolve it, then run tools/upstream.py resolve nomarchy qml/nomarchy/Commons/Util.qml)\nsubshells/nomarchy/data/upstream/conflicts.json: unresolved upstream conflict in qml/plugins/README.md: overlapping upstream and local edits (resolve it, then run tools/upstream.py resolve nomarchy qml/plugins/README.md)\nsubshells/nomarchy/data/upstream/conflicts.json: unresolved upstream conflict in qml/plugins/bar/widgets/KeyboardLayout.qml: overlapping upstream and local edits (resolve it, then run tools/upstream.py resolve nomarchy qml/plugins/bar/widgets/KeyboardLayout.qml)\nsubshells/nomarchy/data/upstream/conflicts.json: unresolved upstream conflict in qml/plugins/panels/bluetooth/Panel.qml: overlapping upstream and local edits (resolve it, then run tools/upstream.py resolve nomarchy qml/plugins/panels/bluetooth/Panel.qml)\nsubshells/nomarchy/data/upstream/conflicts.json: unresolved upstream conflict in qml/plugins/panels/dropbox/Service.qml: overlapping upstream and local edits (resolve it, then run tools/upstream.py resolve nomarchy qml/plugins/panels/dropbox/Service.qml)\nsubshells/nomarchy/data/upstream/conflicts.json: unresolved upstream conflict in qml/plugins/panels/network/Panel.qml: overlapping upstream and local edits (resolve it, then run tools/upstream.py resolve nomarchy qml/plugins/panels/network/Panel.qml)\nsubshells/nomarchy/data/upstream/conflicts.json: unresolved upstream conflict in qml/plugins/panels/power/Panel.qml: overlapping upstream and local edits (resolve it, then run tools/upstream.py resolve nomarchy qml/plugins/panels/power/Panel.qml)\nsubshells/nomarchy/data/upstream/conflicts.json: unresolved upstream conflict in qml/plugins/panels/tailscale/Service.qml: overlapping upstream and local edits (resolve it, then run tools/upstream.py resolve nomarchy qml/plugins/panels/tailscale/Service.qml)\nsubshells/nomarchy/data/upstream/conflicts.json: unresolved upstream conflict in qml/plugins/panels/weather/Panel.qml: overlapping upstream and local edits (resolve it, then run tools/upstream.py resolve nomarchy qml/plugins/panels/weather/Panel.qml)\nsubshells/nomarchy/data/upstream/conflicts.json: unresolved upstream conflict in qml/plugins/services/battery/Service.qml: overlapping upstream and local edits (resolve it, then run tools/upstream.py resolve nomarchy qml/plugins/services/battery/Service.qml)\nsubshells/nomarchy/qml/plugins/voice/effects/HaloEffect.qml:11: QML module 'nomarchy.plugins.voice.effects' is not a platform module, a folder under one of [shell] modules, or listed in requires.qmlModules\nsubshells/nomarchy/qml/plugins/voice/effects/RibbonsEffect.qml:11: QML module 'nomarchy.plugins.voice.effects' is not a platform module, a folder under one of [shell] modules, or listed in requires.qmlModules"
   ],
-  "candidate": "a596c920856f2967d7b41daa30abcb70d8f12493",
+  "candidate": "6d7e7ea3cf1aca2d37cd6c5001098e9235a8366f",
   "changes": [
     {
       "components": [
@@ -579,6 +579,16 @@
       ],
       "disposition": "outside port",
       "local": null,
+      "new": "bin/omarchy-camera-privacy",
+      "old": "bin/omarchy-camera-privacy",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
       "new": "bin/omarchy-camera-relay",
       "old": "bin/omarchy-camera-relay",
       "status": "M"
@@ -1069,6 +1079,16 @@
       ],
       "disposition": "outside port",
       "local": null,
+      "new": "bin/omarchy-network-suggest-timezone",
+      "old": "bin/omarchy-network-suggest-timezone",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
       "new": "bin/omarchy-network-wifi",
       "old": "bin/omarchy-network-wifi",
       "status": "M"
@@ -1199,9 +1219,29 @@
       ],
       "disposition": "outside port",
       "local": null,
+      "new": "bin/omarchy-powerprofiles-cycle",
+      "old": "bin/omarchy-powerprofiles-cycle",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
       "new": "bin/omarchy-powerprofiles-monitor",
       "old": "bin/omarchy-powerprofiles-monitor",
       "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "Ryoku adapter",
+      "local": "bin/omarchy-powerprofiles-set",
+      "new": "bin/omarchy-powerprofiles-set",
+      "old": "bin/omarchy-powerprofiles-set",
+      "status": "M"
     },
     {
       "components": [
@@ -2230,6 +2270,250 @@
       "local": null,
       "new": "default/hypr/bindings/dictation.lua",
       "old": "default/hypr/bindings/dictation.lua",
+      "previousInventory": [],
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "incomingInventory": [
+        {
+          "chord": "XF86AUDIORAISEVOLUME",
+          "definition": "o.bind(\"XF86AudioRaiseVolume\", \"Volume up\", { audio = \"raise\" }, { locked = true, repeating = true })",
+          "id": "7a4d9576f4d0cfa6",
+          "line": 2,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86AUDIOLOWERVOLUME",
+          "definition": "o.bind(\"XF86AudioLowerVolume\", \"Volume down\", { audio = \"lower\" }, { locked = true, repeating = true })",
+          "id": "3c1f979ce03eaac2",
+          "line": 3,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86AUDIOMUTE",
+          "definition": "o.bind(\"XF86AudioMute\", \"Mute\", { audio = \"mute-toggle\" }, { locked = true })",
+          "id": "318d58da2fbad07d",
+          "line": 4,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86AUDIOMICMUTE",
+          "definition": "o.bind(\"XF86AudioMicMute\", \"Mute microphone\", \"omarchy-audio-input-mute\", { locked = true })",
+          "id": "33749835455da2c1",
+          "line": 5,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86WEBCAM",
+          "definition": "o.bind(\"XF86WebCam\", \"Sync camera privacy\", \"omarchy-camera-privacy\", { locked = true, non_consuming = true })",
+          "id": "be4753a689b1966e",
+          "line": 6,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86CAMERAACCESSTOGGLE",
+          "definition": "o.bind(\"XF86CameraAccessToggle\", \"Sync camera privacy\", \"omarchy-camera-privacy\", { locked = true, non_consuming = true })",
+          "id": "a2c08f8f86274764",
+          "line": 7,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86MONBRIGHTNESSUP",
+          "definition": "o.bind(\"XF86MonBrightnessUp\", \"Brightness up\", { brightness = \"raise\" }, { locked = true, repeating = true })",
+          "id": "c33d074c1df8b720",
+          "line": 8,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86MONBRIGHTNESSDOWN",
+          "definition": "o.bind(\"XF86MonBrightnessDown\", \"Brightness down\", { brightness = \"lower\" }, { locked = true, repeating = true })",
+          "id": "da533c2d66d54974",
+          "line": 9,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "SHIFT+XF86MONBRIGHTNESSUP",
+          "definition": "o.bind(\"SHIFT + XF86MonBrightnessUp\", \"Brightness maximum\", \"omarchy-brightness-display 100%\", { locked = true, repeating = true })",
+          "id": "d5ea370f8269c5b0",
+          "line": 10,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "SHIFT+XF86MONBRIGHTNESSDOWN",
+          "definition": "o.bind(\"SHIFT + XF86MonBrightnessDown\", \"Brightness minimum\", \"omarchy-brightness-display 1%\", { locked = true, repeating = true })",
+          "id": "48a8cc3591a4470b",
+          "line": 11,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86KBDBRIGHTNESSUP",
+          "definition": "o.bind(\"XF86KbdBrightnessUp\", \"Keyboard brightness up\", \"omarchy-brightness-keyboard up\", { locked = true, repeating = true })",
+          "id": "9fbba9565070d1e8",
+          "line": 12,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86KBDBRIGHTNESSDOWN",
+          "definition": "o.bind(\"XF86KbdBrightnessDown\", \"Keyboard brightness down\", \"omarchy-brightness-keyboard down\", { locked = true, repeating = true })",
+          "id": "378b50d17b9ce88e",
+          "line": 13,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "CTRL+XF86MONBRIGHTNESSDOWN",
+          "definition": "o.bind(\"CTRL + XF86MonBrightnessDown\", \"Keyboard brightness down\", \"omarchy-brightness-keyboard down\", { locked = true, repeating = true })",
+          "id": "206c5f63c6c539b7",
+          "line": 17,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "CTRL+XF86MONBRIGHTNESSUP",
+          "definition": "o.bind(\"CTRL + XF86MonBrightnessUp\", \"Keyboard brightness up\", \"omarchy-brightness-keyboard up\", { locked = true, repeating = true })",
+          "id": "eb2b76a5b7125cb8",
+          "line": 18,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86KBDLIGHTONOFF",
+          "definition": "o.bind(\"XF86KbdLightOnOff\", \"Keyboard backlight cycle\", \"omarchy-brightness-keyboard cycle\", { locked = true })",
+          "id": "69102c096bcb56e9",
+          "line": 19,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86PERFORMANCEMODE",
+          "definition": "o.bind(\"XF86PerformanceMode\", \"Cycle power profile\", \"omarchy-powerprofiles-cycle\", { locked = true })",
+          "id": "b54f46866b71dd5a",
+          "line": 20,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86TOUCHPADTOGGLE",
+          "definition": "o.bind(\"XF86TouchpadToggle\", \"Toggle touchpad\", \"omarchy-device-touchpad\", { locked = true })",
+          "id": "e8efd592595dcd6e",
+          "line": 21,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86TOUCHPADON",
+          "definition": "o.bind(\"XF86TouchpadOn\", \"Enable touchpad\", \"omarchy-device-touchpad on\", { locked = true })",
+          "id": "61fc7fad64982d01",
+          "line": 22,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86TOUCHPADOFF",
+          "definition": "o.bind(\"XF86TouchpadOff\", \"Disable touchpad\", \"omarchy-device-touchpad off\", { locked = true })",
+          "id": "379e7647b5ade5e0",
+          "line": 23,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "ALT+XF86AUDIORAISEVOLUME",
+          "definition": "o.bind(\"ALT + XF86AudioRaiseVolume\", \"Volume up precise\", \"omarchy-audio-output-volume +1\", { locked = true, repeating = true })",
+          "id": "db9d8cff1d11dcf4",
+          "line": 26,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "ALT+XF86AUDIOLOWERVOLUME",
+          "definition": "o.bind(\"ALT + XF86AudioLowerVolume\", \"Volume down precise\", \"omarchy-audio-output-volume -1\", { locked = true, repeating = true })",
+          "id": "8bcba0c9231d11a8",
+          "line": 27,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "ALT+XF86MONBRIGHTNESSUP",
+          "definition": "o.bind(\"ALT + XF86MonBrightnessUp\", \"Brightness up precise\", \"omarchy-brightness-display +1%\", { locked = true, repeating = true })",
+          "id": "205ba71f02828deb",
+          "line": 28,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "ALT+XF86MONBRIGHTNESSDOWN",
+          "definition": "o.bind(\"ALT + XF86MonBrightnessDown\", \"Brightness down precise\", \"omarchy-brightness-display 1%-\", { locked = true, repeating = true })",
+          "id": "354215d7b6709e95",
+          "line": 29,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86AUDIONEXT",
+          "definition": "o.bind(\"XF86AudioNext\", \"Next track\", { ipc = \"media.next\" }, { locked = true })",
+          "id": "3ea834446b7fc2b8",
+          "line": 32,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "ALT+XF86AUDIOPLAY",
+          "definition": "o.bind(\"ALT + XF86AudioPlay\", \"Next track\", { ipc = \"media.next\" }, { locked = true })",
+          "id": "1a8b5e9fba6cfdf6",
+          "line": 33,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86AUDIOPAUSE",
+          "definition": "o.bind(\"XF86AudioPause\", \"Pause\", { ipc = \"media.playPause\" }, { locked = true })",
+          "id": "1861f18466cee8bc",
+          "line": 34,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86AUDIOPLAY",
+          "definition": "o.bind(\"XF86AudioPlay\", \"Play\", { ipc = \"media.playPause\" }, { locked = true })",
+          "id": "e3359e57005be109",
+          "line": 35,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86AUDIOPREV",
+          "definition": "o.bind(\"XF86AudioPrev\", \"Previous track\", { ipc = \"media.previous\" }, { locked = true })",
+          "id": "58bd4d8e92eb8bf6",
+          "line": 36,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "ALT+SHIFT+XF86AUDIOPLAY",
+          "definition": "o.bind(\"ALT + SHIFT + XF86AudioPlay\", \"Previous track\", { ipc = \"media.previous\" }, { locked = true })",
+          "id": "267ca56458388d90",
+          "line": 37,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86EJECT",
+          "definition": "o.bind(\"XF86Eject\", \"Eject media\", \"eject\", { locked = true })",
+          "id": "6b867ace146945b0",
+          "line": 38,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "SHIFT+XF86AUDIOMUTE",
+          "definition": "o.bind(\"SHIFT + XF86AudioMute\", \"Switch audio output\", \"omarchy-audio-output-switch\", { locked = true })",
+          "id": "f278220737d8c9c9",
+          "line": 40,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "SHIFT+XF86AUDIOPAUSE",
+          "definition": "o.bind(\"SHIFT + XF86AudioPause\", \"Switch media source\", \"omarchy-audio-source-switch\", { locked = true })",
+          "id": "caf9f196a74a06a5",
+          "line": 41,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "SHIFT+XF86AUDIOPLAY",
+          "definition": "o.bind(\"SHIFT + XF86AudioPlay\", \"Switch media source\", \"omarchy-audio-source-switch\", { locked = true })",
+          "id": "c02910c1ffbdcd05",
+          "line": 42,
+          "source": "default/hypr/bindings/media.lua"
+        }
+      ],
+      "local": null,
+      "new": "default/hypr/bindings/media.lua",
+      "old": "default/hypr/bindings/media.lua",
       "previousInventory": [],
       "status": "M"
     },
@@ -5544,6 +5828,16 @@
       "new": "install/hardware/asus/fix-asus-proart-p16-speakers.sh",
       "old": "install/hardware/asus/fix-asus-proart-p16-speakers.sh",
       "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "install/hardware/asus/fix-asus-zenbook-14-ux3480qa-boot.sh",
+      "old": "install/hardware/asus/fix-asus-zenbook-14-ux3480qa-boot.sh",
+      "status": "M"
     },
     {
       "components": [
@@ -56291,6 +56585,16 @@
       ],
       "disposition": "outside port",
       "local": null,
+      "new": "migrations/1796950673.sh",
+      "old": "migrations/1796950673.sh",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
       "new": "plans/backup.md",
       "old": "plans/backup.md",
       "status": "M"
@@ -56746,6 +57050,26 @@
         "shared"
       ],
       "disposition": "merged; local changes preserved",
+      "local": "qml/plugins/notifications/Toast.qml",
+      "new": "shell/plugins/notifications/Toast.qml",
+      "old": "shell/plugins/notifications/Toast.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/plugins/osd/OsdModel.js",
+      "new": "shell/plugins/osd/OsdModel.js",
+      "old": "shell/plugins/osd/OsdModel.js",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
       "local": "qml/plugins/panels/bluetooth/Model.js",
       "new": "shell/plugins/panels/bluetooth/Model.js",
       "old": "shell/plugins/panels/bluetooth/Model.js",
@@ -56761,6 +57085,16 @@
       "new": "shell/plugins/panels/bluetooth/Panel.qml",
       "old": "shell/plugins/panels/bluetooth/Panel.qml",
       "previousInventory": [],
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/plugins/panels/clock/BarWidget.qml",
+      "new": "shell/plugins/panels/clock/BarWidget.qml",
+      "old": "shell/plugins/panels/clock/BarWidget.qml",
       "status": "M"
     },
     {
@@ -58954,6 +59288,250 @@
       "local": null,
       "new": "default/hypr/bindings/dictation.lua",
       "old": "default/hypr/bindings/dictation.lua",
+      "previousInventory": [],
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "incomingInventory": [
+        {
+          "chord": "XF86AUDIORAISEVOLUME",
+          "definition": "o.bind(\"XF86AudioRaiseVolume\", \"Volume up\", { audio = \"raise\" }, { locked = true, repeating = true })",
+          "id": "7a4d9576f4d0cfa6",
+          "line": 2,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86AUDIOLOWERVOLUME",
+          "definition": "o.bind(\"XF86AudioLowerVolume\", \"Volume down\", { audio = \"lower\" }, { locked = true, repeating = true })",
+          "id": "3c1f979ce03eaac2",
+          "line": 3,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86AUDIOMUTE",
+          "definition": "o.bind(\"XF86AudioMute\", \"Mute\", { audio = \"mute-toggle\" }, { locked = true })",
+          "id": "318d58da2fbad07d",
+          "line": 4,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86AUDIOMICMUTE",
+          "definition": "o.bind(\"XF86AudioMicMute\", \"Mute microphone\", \"omarchy-audio-input-mute\", { locked = true })",
+          "id": "33749835455da2c1",
+          "line": 5,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86WEBCAM",
+          "definition": "o.bind(\"XF86WebCam\", \"Sync camera privacy\", \"omarchy-camera-privacy\", { locked = true, non_consuming = true })",
+          "id": "be4753a689b1966e",
+          "line": 6,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86CAMERAACCESSTOGGLE",
+          "definition": "o.bind(\"XF86CameraAccessToggle\", \"Sync camera privacy\", \"omarchy-camera-privacy\", { locked = true, non_consuming = true })",
+          "id": "a2c08f8f86274764",
+          "line": 7,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86MONBRIGHTNESSUP",
+          "definition": "o.bind(\"XF86MonBrightnessUp\", \"Brightness up\", { brightness = \"raise\" }, { locked = true, repeating = true })",
+          "id": "c33d074c1df8b720",
+          "line": 8,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86MONBRIGHTNESSDOWN",
+          "definition": "o.bind(\"XF86MonBrightnessDown\", \"Brightness down\", { brightness = \"lower\" }, { locked = true, repeating = true })",
+          "id": "da533c2d66d54974",
+          "line": 9,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "SHIFT+XF86MONBRIGHTNESSUP",
+          "definition": "o.bind(\"SHIFT + XF86MonBrightnessUp\", \"Brightness maximum\", \"omarchy-brightness-display 100%\", { locked = true, repeating = true })",
+          "id": "d5ea370f8269c5b0",
+          "line": 10,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "SHIFT+XF86MONBRIGHTNESSDOWN",
+          "definition": "o.bind(\"SHIFT + XF86MonBrightnessDown\", \"Brightness minimum\", \"omarchy-brightness-display 1%\", { locked = true, repeating = true })",
+          "id": "48a8cc3591a4470b",
+          "line": 11,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86KBDBRIGHTNESSUP",
+          "definition": "o.bind(\"XF86KbdBrightnessUp\", \"Keyboard brightness up\", \"omarchy-brightness-keyboard up\", { locked = true, repeating = true })",
+          "id": "9fbba9565070d1e8",
+          "line": 12,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86KBDBRIGHTNESSDOWN",
+          "definition": "o.bind(\"XF86KbdBrightnessDown\", \"Keyboard brightness down\", \"omarchy-brightness-keyboard down\", { locked = true, repeating = true })",
+          "id": "378b50d17b9ce88e",
+          "line": 13,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "CTRL+XF86MONBRIGHTNESSDOWN",
+          "definition": "o.bind(\"CTRL + XF86MonBrightnessDown\", \"Keyboard brightness down\", \"omarchy-brightness-keyboard down\", { locked = true, repeating = true })",
+          "id": "206c5f63c6c539b7",
+          "line": 17,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "CTRL+XF86MONBRIGHTNESSUP",
+          "definition": "o.bind(\"CTRL + XF86MonBrightnessUp\", \"Keyboard brightness up\", \"omarchy-brightness-keyboard up\", { locked = true, repeating = true })",
+          "id": "eb2b76a5b7125cb8",
+          "line": 18,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86KBDLIGHTONOFF",
+          "definition": "o.bind(\"XF86KbdLightOnOff\", \"Keyboard backlight cycle\", \"omarchy-brightness-keyboard cycle\", { locked = true })",
+          "id": "69102c096bcb56e9",
+          "line": 19,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86PERFORMANCEMODE",
+          "definition": "o.bind(\"XF86PerformanceMode\", \"Cycle power profile\", \"omarchy-powerprofiles-cycle\", { locked = true })",
+          "id": "b54f46866b71dd5a",
+          "line": 20,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86TOUCHPADTOGGLE",
+          "definition": "o.bind(\"XF86TouchpadToggle\", \"Toggle touchpad\", \"omarchy-device-touchpad\", { locked = true })",
+          "id": "e8efd592595dcd6e",
+          "line": 21,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86TOUCHPADON",
+          "definition": "o.bind(\"XF86TouchpadOn\", \"Enable touchpad\", \"omarchy-device-touchpad on\", { locked = true })",
+          "id": "61fc7fad64982d01",
+          "line": 22,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86TOUCHPADOFF",
+          "definition": "o.bind(\"XF86TouchpadOff\", \"Disable touchpad\", \"omarchy-device-touchpad off\", { locked = true })",
+          "id": "379e7647b5ade5e0",
+          "line": 23,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "ALT+XF86AUDIORAISEVOLUME",
+          "definition": "o.bind(\"ALT + XF86AudioRaiseVolume\", \"Volume up precise\", \"omarchy-audio-output-volume +1\", { locked = true, repeating = true })",
+          "id": "db9d8cff1d11dcf4",
+          "line": 26,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "ALT+XF86AUDIOLOWERVOLUME",
+          "definition": "o.bind(\"ALT + XF86AudioLowerVolume\", \"Volume down precise\", \"omarchy-audio-output-volume -1\", { locked = true, repeating = true })",
+          "id": "8bcba0c9231d11a8",
+          "line": 27,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "ALT+XF86MONBRIGHTNESSUP",
+          "definition": "o.bind(\"ALT + XF86MonBrightnessUp\", \"Brightness up precise\", \"omarchy-brightness-display +1%\", { locked = true, repeating = true })",
+          "id": "205ba71f02828deb",
+          "line": 28,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "ALT+XF86MONBRIGHTNESSDOWN",
+          "definition": "o.bind(\"ALT + XF86MonBrightnessDown\", \"Brightness down precise\", \"omarchy-brightness-display 1%-\", { locked = true, repeating = true })",
+          "id": "354215d7b6709e95",
+          "line": 29,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86AUDIONEXT",
+          "definition": "o.bind(\"XF86AudioNext\", \"Next track\", { ipc = \"media.next\" }, { locked = true })",
+          "id": "3ea834446b7fc2b8",
+          "line": 32,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "ALT+XF86AUDIOPLAY",
+          "definition": "o.bind(\"ALT + XF86AudioPlay\", \"Next track\", { ipc = \"media.next\" }, { locked = true })",
+          "id": "1a8b5e9fba6cfdf6",
+          "line": 33,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86AUDIOPAUSE",
+          "definition": "o.bind(\"XF86AudioPause\", \"Pause\", { ipc = \"media.playPause\" }, { locked = true })",
+          "id": "1861f18466cee8bc",
+          "line": 34,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86AUDIOPLAY",
+          "definition": "o.bind(\"XF86AudioPlay\", \"Play\", { ipc = \"media.playPause\" }, { locked = true })",
+          "id": "e3359e57005be109",
+          "line": 35,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86AUDIOPREV",
+          "definition": "o.bind(\"XF86AudioPrev\", \"Previous track\", { ipc = \"media.previous\" }, { locked = true })",
+          "id": "58bd4d8e92eb8bf6",
+          "line": 36,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "ALT+SHIFT+XF86AUDIOPLAY",
+          "definition": "o.bind(\"ALT + SHIFT + XF86AudioPlay\", \"Previous track\", { ipc = \"media.previous\" }, { locked = true })",
+          "id": "267ca56458388d90",
+          "line": 37,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "XF86EJECT",
+          "definition": "o.bind(\"XF86Eject\", \"Eject media\", \"eject\", { locked = true })",
+          "id": "6b867ace146945b0",
+          "line": 38,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "SHIFT+XF86AUDIOMUTE",
+          "definition": "o.bind(\"SHIFT + XF86AudioMute\", \"Switch audio output\", \"omarchy-audio-output-switch\", { locked = true })",
+          "id": "f278220737d8c9c9",
+          "line": 40,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "SHIFT+XF86AUDIOPAUSE",
+          "definition": "o.bind(\"SHIFT + XF86AudioPause\", \"Switch media source\", \"omarchy-audio-source-switch\", { locked = true })",
+          "id": "caf9f196a74a06a5",
+          "line": 41,
+          "source": "default/hypr/bindings/media.lua"
+        },
+        {
+          "chord": "SHIFT+XF86AUDIOPLAY",
+          "definition": "o.bind(\"SHIFT + XF86AudioPlay\", \"Switch media source\", \"omarchy-audio-source-switch\", { locked = true })",
+          "id": "c02910c1ffbdcd05",
+          "line": 42,
+          "source": "default/hypr/bindings/media.lua"
+        }
+      ],
+      "local": null,
+      "new": "default/hypr/bindings/media.lua",
+      "old": "default/hypr/bindings/media.lua",
       "previousInventory": [],
       "status": "M"
     },
@@ -61425,12 +62003,60 @@
       "sha": "a596c920856f2967d7b41daa30abcb70d8f12493",
       "subject": "audio: tune the Lenovo Yoga Slim 7x 14Q8X9 speakers (#22309)",
       "url": "https://github.com/basecamp/omarchy/commit/a596c920856f2967d7b41daa30abcb70d8f12493"
+    },
+    {
+      "author": "Josh O'Rourke",
+      "sha": "9b941b726f4b359f58f5a4f7ec71c8f8bb6b40fd",
+      "subject": "Keep CX at minimum operating level in sleep on ASUS Zenbook 14 (UX3480QA) (#22857)",
+      "url": "https://github.com/basecamp/omarchy/commit/9b941b726f4b359f58f5a4f7ec71c8f8bb6b40fd"
+    },
+    {
+      "author": "David Heinemeier Hansson",
+      "sha": "5e4b286bf225755320672efed93b452db3532d6b",
+      "subject": "Keep notification actions steady across the bottom edge (#22980)",
+      "url": "https://github.com/basecamp/omarchy/commit/5e4b286bf225755320672efed93b452db3532d6b"
+    },
+    {
+      "author": "David Heinemeier Hansson",
+      "sha": "f31299defbfaeda0e06c03a07accc4cb18e1b679",
+      "subject": "Suggest switching to local time after connecting or waking (#22981)",
+      "url": "https://github.com/basecamp/omarchy/commit/f31299defbfaeda0e06c03a07accc4cb18e1b679"
+    },
+    {
+      "author": "Omarchybot",
+      "sha": "b100d518dd2c200783a1b29271a6f0133b8656ad",
+      "subject": "Update translations (#22985)",
+      "url": "https://github.com/basecamp/omarchy/commit/b100d518dd2c200783a1b29271a6f0133b8656ad"
+    },
+    {
+      "author": "Josh O'Rourke",
+      "sha": "8d7b334dd74cb92c86513ce2e8bbe6c1d95036e7",
+      "subject": "Bind XF86PerformanceMode to cycle power profiles with OSD (#22773)",
+      "url": "https://github.com/basecamp/omarchy/commit/8d7b334dd74cb92c86513ce2e8bbe6c1d95036e7"
+    },
+    {
+      "author": "Omarchybot",
+      "sha": "adae5d1f232c46498776f7a09faa83ecceea823b",
+      "subject": "Update translations (#22998)",
+      "url": "https://github.com/basecamp/omarchy/commit/adae5d1f232c46498776f7a09faa83ecceea823b"
+    },
+    {
+      "author": "Josh O'Rourke",
+      "sha": "51333051be9617a21afd9ed67f2ed530d15e9608",
+      "subject": "Sync camera-privacy keyboard LED and OSD with V4L2 privacy switch (#22379)",
+      "url": "https://github.com/basecamp/omarchy/commit/51333051be9617a21afd9ed67f2ed530d15e9608"
+    },
+    {
+      "author": "Omarchybot",
+      "sha": "6d7e7ea3cf1aca2d37cd6c5001098e9235a8366f",
+      "subject": "Update translations (#23000)",
+      "url": "https://github.com/basecamp/omarchy/commit/6d7e7ea3cf1aca2d37cd6c5001098e9235a8366f"
     }
   ],
   "upstreams": [
     {
       "accepted": "9bc01e7ce6f1b1f30fde9605acc64a86fe11b08b",
-      "candidate": "a596c920856f2967d7b41daa30abcb70d8f12493",
+      "candidate": "6d7e7ea3cf1aca2d37cd6c5001098e9235a8366f",
       "previous": "9bc01e7ce6f1b1f30fde9605acc64a86fe11b08b",
       "repo": "basecamp/omarchy"
     }
@@ -61456,6 +62082,7 @@
     "Upstream changed the source of Ryoku adapter bin/omarchy-plugin-add: bin/omarchy-plugin-add (Ryoku adapter (protected in schema 1).)",
     "Upstream changed the source of Ryoku adapter bin/omarchy-plugin-disable: bin/omarchy-plugin-disable (Ryoku adapter (protected in schema 1).)",
     "Upstream changed the source of Ryoku adapter bin/omarchy-plugin-enable: bin/omarchy-plugin-enable (Ryoku adapter (protected in schema 1).)",
+    "Upstream changed the source of Ryoku adapter bin/omarchy-powerprofiles-set: bin/omarchy-powerprofiles-set (Ryoku adapter (protected in schema 1).)",
     "Upstream changed the source of Ryoku adapter bin/omarchy-restart-shell: bin/omarchy-restart-shell (Ryoku adapter (protected in schema 1).)",
     "Upstream changed the source of Ryoku adapter bin/omarchy-shell: bin/omarchy-shell (Ryoku adapter (protected in schema 1).)",
     "Upstream changed the source of Ryoku adapter bin/omarchy-sudo-passwordless: bin/omarchy-sudo-passwordless (Ryoku adapter (protected in schema 1).)",
