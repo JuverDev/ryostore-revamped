@@ -210,6 +210,24 @@
       "sha": "9bbf7c6a837e285d381e7b09e1e6cbdf4f4a988b",
       "subject": "feat(agent): add Chat and Agent tabs with live CPU usage",
       "url": "https://github.com/hakuimaku/hakuspace/commit/9bbf7c6a837e285d381e7b09e1e6cbdf4f4a988b"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "cf53677af8b8e0cf58489c0e7b1aea82deedfa8a",
+      "subject": "feat(agent): add persistent chat history and conversation drawer",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/cf53677af8b8e0cf58489c0e7b1aea82deedfa8a"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "e4d82998767fa2bc1c39a8aec589bd60a4b85157",
+      "subject": "feat(agent): dock conversation sidebar and add transcript controls",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/e4d82998767fa2bc1c39a8aec589bd60a4b85157"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "446bf6777a27d41832f28813743a30acc0d2e04a",
+      "subject": "fix(agent): refine the Tensey mode picker",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/446bf6777a27d41832f28813743a30acc0d2e04a"
     }
   ]
 }
