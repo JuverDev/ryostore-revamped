@@ -8319,7 +8319,7 @@
       "description": "Quickshell Rise's configurable horizontal bar, with five forms, draggable widgets, panels, plugin slots, and its own settings window on Ryoku's platform services. Its image picker is also selectable on its own as a wallpaper picker.",
       "id": "qsbar",
       "manifest": "manifest.json",
-      "manifestSha256": "66d2fda84a7777f9f84abe88de09238ff9615d3180fe97fd8bebfe14649e03e8",
+      "manifestSha256": "c7c7796f63c7903ca1920241cdc87ca08f71aea326edc66242276ca5de9f4a55",
       "metadata": {
         "resourceDelta": {
           "cpuPct": 0.8,
@@ -8336,12 +8336,12 @@
       "origin": "upstream",
       "parts": {
         "bar": {
-          "bytes": 1441415,
+          "bytes": 1441993,
           "files": 129,
           "name": "QS Bar"
         },
         "desktop": {
-          "bytes": 4888926,
+          "bytes": 4889504,
           "files": 162,
           "name": "QS Bar"
         },
